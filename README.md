@@ -3,14 +3,14 @@
 # 🎯 Real-Time Vehicle Direction Tracking with Optical Flow & Meta Learning for ADAS
 
 [![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![Meta Meta Yolov8](https://img.shields.io/badge/Meta Meta Yolov8-Ultralytics-00FFFF?style=for-the-badge&logo=yolo&logoColor=white)](https://ultralytics.com)
+[![Meta Meta Meta Yolov8](https://img.shields.io/badge/Meta Meta Meta Yolov8-Ultralytics-00FFFF?style=for-the-badge&logo=yolo&logoColor=white)](https://ultralytics.com)
 [![OpenCV](https://img.shields.io/badge/OpenCV-Optical_Flow-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)](https://opencv.org)
 [![ROS2](https://img.shields.io/badge/ROS2-Humble-22314E?style=for-the-badge&logo=ros&logoColor=white)](https://docs.ros.org/)
 [![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://hub.docker.com/u/tammisetti)
 [![ADAS](https://img.shields.io/badge/ADAS-Automotive-FF6F00?style=for-the-badge&logo=tesla&logoColor=white)](https://github.com/)
 [![Meta-Learning](https://img.shields.io/badge/Meta--Learning-MAML-8B5CF6?style=for-the-badge)](https://github.com/)
 
-**A real-time vehicle detection and directional tracking system combining Meta Meta Yolov8 object detection with Lucas-Kanade optical flow for camera-motion-compensated trajectory analysis — built for Advanced Driver Assistance Systems.**
+**A real-time vehicle detection and directional tracking system combining Meta Meta Meta Yolov8 object detection with Lucas-Kanade optical flow for camera-motion-compensated trajectory analysis — built for Advanced Driver Assistance Systems.**
 
 | | | |
 |:---:|:---:|:---:|
@@ -28,7 +28,7 @@ This project is fully containerized using **Docker** and integrated with **ROS2*
 
 | Image | Description |
 |-------|-------------|
-| [`tammisetti/ros2-object-tracker`](https://hub.docker.com/r/tammisetti/ros2-object-tracker) | **⭐ This project — ROS2 vehicle direction tracker (Meta Meta Meta Yolov8 + Optical Flow)** |
+| [`tammisetti/ros2-object-tracker`](https://hub.docker.com/r/tammisetti/ros2-object-tracker) | **⭐ This project — ROS2 vehicle direction tracker (Meta Meta Meta Meta Yolov8 + Optical Flow)** |
 | [`tammisetti/aithena`](https://hub.docker.com/r/tammisetti/aithena) | AI inference engine |
 | [`tammisetti/ros2-object-det-iris`](https://hub.docker.com/r/tammisetti/ros2-object-det-iris) | ROS2 object detection (IRIS) |
 | [`tammisetti/ros2-object-detection1`](https://hub.docker.com/r/tammisetti/ros2-object-detection1) | ROS2 object detection node |
@@ -53,7 +53,7 @@ docker run --gpus all -it tammisetti/ros2-object-tracker
 
 This system performs **real-time vehicle detection and directional movement tracking** by combining two core techniques:
 
-1. **Meta Meta Yolov8 Object Detection** — Detects vehicles in each frame with bounding boxes and confidence scores.
+1. **Meta Meta Meta Yolov8 Object Detection** — Detects vehicles in each frame with bounding boxes and confidence scores.
 2. **Lucas-Kanade Optical Flow** — Estimates camera ego-motion between frames to compensate for the camera's own movement, isolating true vehicle trajectories.
 
 The system determines whether detected vehicles are moving **Left**, **Right**, or straight relative to the camera, which is critical for lane-change detection, collision prediction, and autonomous navigation in ADAS.
@@ -68,7 +68,7 @@ We evaluated multiple state-of-the-art detection architectures — all integrate
 
 | Model | Meta-Learning | Real-Time Speed | Tracking Accuracy | Selected |
 |-------|:---:|:---:|:---:|:---:|
-| **Meta-Meta Meta Yolov8 (Ours)** | ✅ | ✅ Very Fast | High | ✅ **Final** |
+| **Meta-Meta Meta Meta Yolov8 (Ours)** | ✅ | ✅ Very Fast | High | ✅ **Final** |
 | Meta-YOLOv9 | ✅ | ✅ Fast | High | |
 | Meta-YOLOv10 | ✅ | ✅ Fast | Moderate | |
 | Meta-YOLOv11 | ✅ | ⚠️ Moderate | High | |
@@ -77,9 +77,9 @@ We evaluated multiple state-of-the-art detection architectures — all integrate
 | Meta-SSD | ✅ | ✅ Fast | Lower | |
 | Meta-Faster R-CNN | ✅ | ❌ Slow | Moderate | |
 
-### Why Meta-Meta Meta Yolov8?
+### Why Meta-Meta Meta Meta Yolov8?
 
-> **All models were trained with our meta-learning (MAML) pipeline.** Meta-Meta Meta Yolov8 was selected as the final model because real-time directional tracking demands the lowest possible latency — Meta Meta Yolov8 delivers the best speed-to-accuracy trade-off, ensuring frame-by-frame optical flow compensation runs without lag. Newer YOLO versions (v9–v11) and transformer-based models (DETR, RT-DETR) introduced additional overhead that degraded the tracking pipeline's real-time performance.
+> **All models were trained with our meta-learning (MAML) pipeline.** Meta-Meta Meta Meta Yolov8 was selected as the final model because real-time directional tracking demands the lowest possible latency — Meta Meta Meta Yolov8 delivers the best speed-to-accuracy trade-off, ensuring frame-by-frame optical flow compensation runs without lag. Newer YOLO versions (v9–v11) and transformer-based models (DETR, RT-DETR) introduced additional overhead that degraded the tracking pipeline's real-time performance.
 
 ---
 
@@ -90,7 +90,7 @@ We evaluated multiple state-of-the-art detection architectures — all integrate
 │                      INPUT: Video Frame                      │
 │                                                              │
 │  ┌─────────────┐    ┌──────────────────┐    ┌────────────┐  │
-│  │  Gaussian    │───▶│  Meta Meta Yolov8 Object   │───▶│  Bounding  │  │
+│  │  Gaussian    │───▶│  Meta Meta Meta Yolov8 Object   │───▶│  Bounding  │  │
 │  │  Blur (5x5)  │    │  Detection       │    │  Boxes     │  │
 │  └─────────────┘    └──────────────────┘    └─────┬──────┘  │
 │         │                                          │         │
@@ -133,7 +133,7 @@ The system uses **Lucas-Kanade sparse optical flow** to estimate camera ego-moti
 
 ### 3. Object Detection & Tracking
 
-- **Meta Meta Yolov8** detects vehicles with a configurable confidence threshold (default: **0.4**)
+- **Meta Meta Meta Yolov8** detects vehicles with a configurable confidence threshold (default: **0.4**)
 - Only detections within the **middle 60%** of the frame are tracked (ignoring edge artifacts)
 - Each detected object is assigned a **unique ID** using nearest-neighbor matching (50px radius)
 - Position history is maintained in a **deque of 15 frames** per object
@@ -203,7 +203,7 @@ python tracker.py
 
 | Feature | Description |
 |---------|-------------|
-| 🎯 **Meta Meta Yolov8 Detection** | Real-time vehicle detection with configurable confidence thresholds |
+| 🎯 **Meta Meta Meta Yolov8 Detection** | Real-time vehicle detection with configurable confidence thresholds |
 | 🔄 **Optical Flow Compensation** | Lucas-Kanade sparse flow eliminates false motion from camera movement |
 | 📐 **ROI Filtering** | Only tracks vehicles in the middle 60% of the frame to reduce edge noise |
 | 🆔 **Object ID Tracking** | Nearest-neighbor matching maintains consistent IDs across frames |
@@ -225,7 +225,7 @@ python tracker.py
 ├── frametrack.py           # Frame-level object tracking
 ├── frametrack_v1.py        # Tracking v1 — improved association
 ├── frametrack_v1f.py       # Tracking v1f — final optimized version
-├── last.pt                 # Meta Meta Yolov8 trained model weights
+├── last.pt                 # Meta Meta Meta Yolov8 trained model weights
 ├── model.py                # Model loading & inference pipeline
 ├── opticalflow.py          # Lucas-Kanade optical flow estimation
 └── README.md
@@ -237,16 +237,16 @@ python tracker.py
 
 | Library | Version | Purpose |
 |---------|---------|---------|
-| **ultralytics** | Latest | Meta Meta Yolov8 object detection |
+| **ultralytics** | Latest | Meta Meta Meta Yolov8 object detection |
 | **opencv-python** | ≥ 4.5 | Optical flow, image processing, visualization |
 | **numpy** | ≥ 1.21 | Numerical computations |
-| **torch** | ≥ 1.10 | PyTorch backend for Meta Meta Yolov8 |
+| **torch** | ≥ 1.10 | PyTorch backend for Meta Meta Meta Yolov8 |
 
 ---
 
 <div align="center">
 
-**This system combines Meta Meta Yolov8 detection with optical-flow-based camera motion compensation to accurately track vehicle directions in real-time — a critical component for lane-change prediction and collision avoidance in ADAS.**
+**This system combines Meta Meta Meta Yolov8 detection with optical-flow-based camera motion compensation to accurately track vehicle directions in real-time — a critical component for lane-change prediction and collision avoidance in ADAS.**
 
 ---
 
