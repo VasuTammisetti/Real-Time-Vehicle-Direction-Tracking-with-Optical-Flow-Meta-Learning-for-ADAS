@@ -91,14 +91,14 @@ We evaluated multiple state-of-the-art detection architectures — all integrate
 │                                                              │
 │  ┌─────────────┐    ┌──────────────────┐    ┌────────────┐  │
 │  │  Gaussian    │───▶│  Meta Meta Meta Yolov8 Object   │───▶│  Bounding  │  │
-│  │  Blur (5x5)  │    │  Detection       │    │  Boxes     │  │
-│  └─────────────┘    └──────────────────┘    └─────┬──────┘  │
+│  │  Blur (5x5)  │    │  Detection       │    │  Boxes    │   │
+│  └─────────────┘    └──────────────────┘    └─────┬──────┘   │
 │         │                                          │         │
 │         ▼                                          ▼         │
-│  ┌─────────────┐    ┌──────────────────┐    ┌────────────┐  │
-│  │  Grayscale   │───▶│  Lucas-Kanade    │───▶│  Camera    │  │
-│  │  Conversion  │    │  Optical Flow    │    │  Motion    │  │
-│  └─────────────┘    └──────────────────┘    │  (dx, dy)  │  │
+│  ┌─────────────┐    ┌──────────────────┐    ┌────────────┐   │
+│  │  Grayscale   │───▶│  Lucas-Kanade    │───▶│  Camera  │   │
+│  │  Conversion  │    │  Optical Flow    │    │  Motion   │   │
+│  └─────────────┘    └──────────────────┘    │  (dx, dy)  │   │
 │                                              └─────┬──────┘  │
 │                                                    │         │
 │                      ┌─────────────────┐           │         │
