@@ -95,10 +95,17 @@ We evaluated multiple state-of-the-art detection architectures — all integrate
 │  └─────────────┘    └──────────────────┘    └─────┬──────┘  │
 │         │                                          │         │
 │         ▼                                          ▼         │
+<<<<<<< Updated upstream
 │  ┌─────────────┐    ┌──────────────────┐    ┌────────────┐  │
 │  │  Grayscale   │───▶│  Lucas-Kanade    │───▶│  Camera    │  │
 │  │  Conversion  │    │  Optical Flow    │    │  Motion    │  │
 │  └─────────────┘    └──────────────────┘    │  (dx, dy)  │  │
+=======
+│  ┌─────────────┐    ┌──────────────────┐    ┌────────────┐   │
+│  │  Grayscale  │───▶│  Lucas-Kanade    │───▶│  Camera  │   │
+│  │  Conversion │    │  Optical Flow    │    │  Motion   │   │
+│  └─────────────┘    └──────────────────┘    │  (dx, dy)  │   │
+>>>>>>> Stashed changes
 │                                              └─────┬──────┘  │
 │                                                    │         │
 │                      ┌─────────────────┐           │         │
